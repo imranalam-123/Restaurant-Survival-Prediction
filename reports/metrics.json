@@ -1,0 +1,19 @@
+{
+  "dataset_rows_total": 16822,
+  "restaurant_rows": 5793,
+  "features_used": 61,
+  "features_excluded_for_leakage_or_identity": ["business_id", "is_open", "years_in_business", "num_checkins", "has_checkin"],
+  "train_rows": 4634,
+  "test_rows": 1159,
+  "class_counts_restaurants": {"open": 3846, "closed": 1947},
+  "best_model_by_roc_auc": "Gradient Boosting",
+  "test_metrics": [
+    {"model":"Gradient Boosting","accuracy":0.7135461604831751,"balanced_accuracy":0.6350171718182122,"precision_open":0.7403740374037404,"recall_open":0.8751625487646294,"f1_open":0.8021454112038141,"roc_auc":0.7394318295488647,"average_precision":0.8384814895548349},
+    {"model":"Random Forest","accuracy":0.6867989646246765,"balanced_accuracy":0.6761511786869394,"precision_open":0.7967836257309941,"recall_open":0.7087126137841352,"f1_open":0.7501720578114246,"roc_auc":0.7337134473675435,"average_precision":0.8364399765184296},
+    {"model":"XGBoost","accuracy":0.7118205349439172,"balanced_accuracy":0.62234336967757,"precision_open":0.7306468716861082,"recall_open":0.8959687906371911,"f1_open":0.8049065420560748,"roc_auc":0.7321263045580342,"average_precision":0.8309592710980351},
+    {"model":"Logistic Regression","accuracy":0.6557377049180327,"balanced_accuracy":0.6634857123803808,"precision_open":0.8013029315960914,"recall_open":0.6397919375812744,"f1_open":0.7114967462039046,"roc_auc":0.7129505518322165,"average_precision":0.8149550658912295}
+  ],
+  "best_model_cv":{"roc_auc_mean":0.7155847884510688,"roc_auc_std":0.008363424904921663,"f1_mean":0.7956025487125217,"balanced_accuracy_mean":0.6340287594675291},
+  "risk_thresholds":{"low_max":0.29869302662459235,"medium_max":0.5356576042609353},
+  "target_definition":"Yelp is_open listing status, not verified future survival."
+}
